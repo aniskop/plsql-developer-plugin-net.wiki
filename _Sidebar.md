@@ -7,6 +7,7 @@
 
 **Tips &amp; hints**
 * Using "PL/SQL Developer Plug-In interface Documentation"
+* [[Validating DLL exports]]
 * Working with color preferences
 * Referencing external C# assemblies
 
