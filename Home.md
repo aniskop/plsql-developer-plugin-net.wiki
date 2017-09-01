@@ -1,12 +1,20 @@
 **plsql-developer-plugin-net** is the project which goal is providing documentation, tips & hints,  demonstrating and explaining how plug-ins for PL/SQL Developer IDE can be created using C# programming language.
 
-Tools required
-==============
-* Microsoft Visual Studio. For this project Visual Studio 2015 Community edition has been used, but any other version should also be good.
+# Requirements
+* Microsoft Windows OS
+* Microsoft Visual Studio to build plug-ins.
+* PL/SQL Developer IDE to run the plug-ins.
+
+For this project plug-in has been built using:
+* Windows 7 OS (32-bit).
+* Visual Studio 2015 Community Edition.
+* PL/SQL Developer 10 (32-bit).
+
+Any other versions of Windows OS, Visual Studio and PL/SQL Developer should also be good.
 
 Starting point
 ==============
-You can start by reading Main concepts or by studying the source code and explanation of the demo plug-in.
+You can start by reading "Main concepts" section or by studying the source code and explanation of the demo plug-in.
 
 Cann't wait creating your plug-in?
 ==================================
