@@ -1,5 +1,5 @@
 **Main concepts**
-* [Intro](./Intro.md)
+* [[Intro]]
 * Anatomy of the plug-in
 * Exporting functions in C++ style
 * Using PL/SQL Developer callbacks
