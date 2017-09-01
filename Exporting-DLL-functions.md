@@ -43,7 +43,7 @@ cd F:\Microsoft Visual Studio 14.0\VC\bin
 dumpbin /exports "C:\Program Files\PLSQL Developer\PlugIns\DemoPluginNet.dll"
 ```
 
-In the output list of exports you must see all the methods you've decorated with `DllExport`. The output should be like this:
+In the output list of exports you must see _all the methods_ you've decorated with `[DllExport]`. The output should be like this:
 ```
 Microsoft (R) COFF/PE Dumper Version 14.00.23506.0
 Copyright (C) Microsoft Corporation.  All rights reserved.
