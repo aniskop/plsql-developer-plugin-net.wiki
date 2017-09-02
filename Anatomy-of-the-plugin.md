@@ -1,4 +1,4 @@
-This article gives a quick overview of the plug-in structure, main exported functions and some of their nuances. The article is intended to provide more details to the description given in the official "PL/SQL Developer Plug-In interface Documentation".
+This article gives a quick overview of the plug-in structure, main exported functions and some of their nuances.
 
 "PL/SQL Developer Plug-In interface Documentation" lists lots of functions,  which plug-in can export in order to be called by PL/SQL Developer. But only a small subset is of great importance to the plug-in and are used often.
 
