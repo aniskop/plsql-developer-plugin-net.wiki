@@ -6,7 +6,9 @@ So, in order to export DLL function using UnmanagedExports, these steps must be 
 3. Include `RGiesecke.DllExport` namespace &mdash; this comes from UnmanagedExports.
 4. Include `System.Runtime.InteropServices` &mdash; this is C# namespace.
 5. Make the desired method `public static`.
-6. Decorate the desired method with `[DllExport]`. The function will be exported with the name, specified in `DllExport`, not the actual method name. Both names can match, but not necessarilly. See [UnmanagedExports home page](https://sites.google.com/site/robertgiesecke/Home/uploads/unmanagedexports) for usage details.
+6. Decorate the desired method with `[DllExport]`.
+
+__Important:__ The function will be exported with the name, specified in `[DllExport]`, not the actual method name. Both names can match, but not necessarilly. See [UnmanagedExports home page](https://sites.google.com/site/robertgiesecke/Home/uploads/unmanagedexports) for usage details.
 
 The resulting C# code should look like this:
 ```csharp
