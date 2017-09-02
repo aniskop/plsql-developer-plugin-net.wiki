@@ -1,4 +1,4 @@
-This article focuses and explains in details the process of registering a callback, because it is tricky. Calling the callback is straightforward.
+This article focuses on and explains in details the process of registering a callback, because it is tricky. Calling the callback is straightforward.
 
 # Concepts
 
