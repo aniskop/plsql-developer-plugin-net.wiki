@@ -3,7 +3,7 @@
 **Main concepts**
 * Anatomy of the plug-in
 * [[Exporting DLL functions|Exporting-DLL-functions]]
-* Using PL/SQL Developer callbacks
+* [[Using PL/SQL Developer callbacks|Using-PLSQL-Developer-callbacks]]
 * [[Mapping function signatures|Mapping-function-signatures]]
 
 **Tips &amp; hints**
