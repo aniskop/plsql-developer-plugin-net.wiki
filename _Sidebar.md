@@ -1,7 +1,7 @@
 **Main concepts**
 * [[Intro]]
 * Anatomy of the plug-in
-* [[Exporting functions in C++ style|Exporting-DLL-functions]]
+* [[Exporting DLL functions|Exporting-DLL-functions]]
 * Using PL/SQL Developer callbacks
 * [[Mapping function signatures|Mapping-function-signatures]]
 
