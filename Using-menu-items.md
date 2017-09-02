@@ -14,16 +14,19 @@ public static string CreateMenuItem(int index)
 {
     if (index == DEMO_OPEN_FILE_MENU_INDEX)
     {
-        // This will work when index = 10
+        // This will create Demo open file dialog... menu item
+        // under Tools menu, when index = 10
         return "Tools / Demo open file dialog...";
     }
     else if (index == DEMO_SAVE_FILE_MENU_INDEX)
     {
-        // This will work when index = 11
+        // This will create Demo save file dialog... menu item
+        // under Tools menu, when index = 11
         return "Tools / Demo save file dialog...";
     }
     else
     {
+        // For other index values no menu items will be created
         return "";
     }
 }
