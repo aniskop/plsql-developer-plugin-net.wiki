@@ -7,6 +7,7 @@
 * [[Mapping function signatures|Mapping-function-signatures]]
 
 **Tips &amp; hints**
+* [[Using menu items|Using-menu-items]]
 * Using "PL/SQL Developer Plug-In interface Documentation"
 * [[Validating DLL exports]]
 * Working with color preferences
