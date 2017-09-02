@@ -1,7 +1,7 @@
 [[Intro]]
 
 **Main concepts**
-* Anatomy of the plug-in
+* [[Anatomy of the plug-in|Anatomy-of-the-plugin]]
 * [[Exporting DLL functions|Exporting-DLL-functions]]
 * [[Using PL/SQL Developer callbacks|Using-PLSQL-Developer-callbacks]]
 * [[Mapping function signatures|Mapping-function-signatures]]
