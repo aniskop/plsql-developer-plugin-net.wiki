@@ -1,5 +1,6 @@
+[[Intro]]
+
 **Main concepts**
-* [[Intro]]
 * Anatomy of the plug-in
 * [[Exporting DLL functions|Exporting-DLL-functions]]
 * Using PL/SQL Developer callbacks
