@@ -10,6 +10,6 @@ This article gives a quick overview of the plug-in structure, main exported func
 1. assign your menu item an index in range [1; 99], and
 2. use `if` statement to check,  whether `CreateMenuItem` has been called for your index.
 
-`OnMenuClick` is a click event handler for the menu item previously created with `CreateMenuItem`. If your plug-in created any menu items, the function is mandatory for export. If no menu items have been created, plug-in don't need to export this function.
+`OnMenuClick` is a click event handler for the menu item previously created with `CreateMenuItem`. If your plug-in created any menu items, the function is mandatory for export. If no menu items have been created, plug-in don't need to export this function. See [[Using menu items|Using-menu-items]] for details.
 
 `PlugInName` and `PlugInShortName` are also worth mentioning. These are used for command line plug-ins. If your plug-in accepts commands in PL/SQL Developer command window, you probably want to export them &mdash; those functions define command, which must be typed in command window to call your plugin. If you don't export, then DLL file name must be typed as a command, which is not convenient. `PlugInName` defines the long name for the command, `PlugInShortName` the short one for quick typing. `PlugInName` also is used for online updates, as the official documentation states.
