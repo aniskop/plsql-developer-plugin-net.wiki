@@ -8,7 +8,7 @@ In order to call PL/SQL Developer's API from your plug-in:
 3. Register the callback of interest. In other words, assign the pointer to the delegate variable.
 4. Use class member variable to call the callback.
 
-The first 2 steps &mdash; declaring a delegate and a class member &mdash; are simple. Delegate's signature must match the signature of the desired callback. See [[Mapping-function-signatures]] for details.
+The first 2 steps &mdash; declaring a delegate and a class member &mdash; are simple. Delegate's signature must match the signature of the desired callback. See [[Mapping function signatures|Mapping-function-signatures]] for details.
 
 Using delegates for calling the callbacks is also easy and straightforward. You can refer to the official [Using Delegates](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/delegates/using-delegates) article for details.
 
