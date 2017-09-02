@@ -12,7 +12,7 @@ The first 2 steps &mdash; declaring a delegate and a class member &mdash; are si
 
 Using delegates for calling the callbacks is also easy and straightforward. You can refer to the official [Using Delegates](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/delegates/using-delegates) article for details.
 
-Registering a callback is where all magic happens. Callbacks are registered within `RegisterCallback`, method which must be exported:
+Registering a callback is where all magic happens. Callbacks are registered within `RegisterCallback` method, which must be exported:
 
 ```csharp
 [DllExport("RegisterCallback", CallingConvention = CallingConvention.Cdecl)]
@@ -21,7 +21,7 @@ public static void RegisterCallback(int index, IntPtr function);
 
 PL/SQL Developer calls `RegisterCallback` and passes the unique callback index (`int index`) and the pointer (`IntPtr function`) for calling the callback. `IntPtr` is C# data type for unmanaged pointers.
 
-`RegisterCallback` is called with all the possible index values (roughly 250, depending on the version of IDE). Your plug-in does not need all of them. Use `index` parameter and `if` or `switch` statement to distinguish only the callbacks of interest. It is recommended to declare constants for the indices of interest to improve the code readability.
+`RegisterCallback` is called with all the possible index values (roughly 250 times, depending on the version of IDE). Your plug-in does not need all of them. Use `index` parameter and `if` or `switch` statement to distinguish only the callbacks you need. It is recommended to declare constants for those indices to improve the code readability.
 
 ```csharp
 private const int CREATE_WINDOW_CALLBACK = 20;
