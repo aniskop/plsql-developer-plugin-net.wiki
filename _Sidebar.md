@@ -3,7 +3,7 @@
 * Anatomy of the plug-in
 * [[Exporting functions in C++ style|Exporting-DLL-functions]]
 * Using PL/SQL Developer callbacks
-* Mapping data types
+* [[Mapping function signatures|Mapping-function-signatures]]
 
 **Tips &amp; hints**
 * Using "PL/SQL Developer Plug-In interface Documentation"
