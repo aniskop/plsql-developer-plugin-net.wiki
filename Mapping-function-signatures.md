@@ -12,6 +12,7 @@ This table provides mapping rules between C#, C++ and Delphi data types.
 | int       | int         | int        |
 | void      | procedure   | void       |
 | BOOL      | Bool        | [MarshalAs(UnmanagedType.Bool)] bool |
+| void*     | Pointer     | IntPtr     |
 
 __Note:__ C# bool is different from C++ and Delphi's, thus it must be marshalled.
 
