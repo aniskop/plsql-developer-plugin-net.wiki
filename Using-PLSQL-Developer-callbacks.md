@@ -1,3 +1,5 @@
+This article focuses and explains in details the process of registering a callback, because it is tricky. Calling the callback is straightforward.
+
 # Concepts
 
 PL/SQL Developer provides API, which can be called from your plug-in. Those procedures and functions are called callbacks. PL/SQL Developer provides the plug-in with the pointers to all those callbacks. Plug-in calls those procedures and functions by their pointers &mdash; in C# [delegates](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/delegates/) are used for this purpose.
