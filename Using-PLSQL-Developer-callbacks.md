@@ -56,7 +56,7 @@ The reason for that is the fact, that delegates are pointers to C# managed memor
 
 # Example
 
-The code fragment from the demo plug-in demonstrates the process of registering the callbacks of interest and calling them in `CreateSqlWindow` method. You can see the full code in  [DemoPlugin.cs](https://github.com/aniskop/plsql-developer-plugin-net/blob/master/PlsqlDeveloperPluginNet/DemoPluginNet/).
+The code fragment from the demo plug-in demonstrates the process of registering the callbacks of interest and calling them in `CreateSqlWindow` method. You can see the full code in  [DemoPlugin.cs](https://github.com/aniskop/plsql-developer-plugin-net/blob/master/PlsqlDeveloperPluginNet/DemoPluginNet/DemoPlugin.cs).
 
 ```csharp
 using System;
