@@ -9,7 +9,7 @@
 
 **Tips &amp; hints**
 * [[Using menu items|Using-menu-items]]
-* Accepting commands in the command window
+* [[Accepting commands in the command window|Accepting-commands-in-the-command-window]]
 * Using "PL/SQL Developer Plug-In interface Documentation"
 * [[Validating DLL exports]]
 * Working with color preferences
