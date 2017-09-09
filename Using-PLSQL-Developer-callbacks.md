@@ -54,9 +54,9 @@ createWindowCallback = (IdeCreateWindow)Marshal.GetDelegateForFunctionPointer(fu
 
 The reason for that is the fact, that delegates are pointers to C# managed memory area, but PL/SQL Developer's provided pointers are outside the managed memory.
 
-# The complete example
+# Example
 
-The code fragment from the demo plug-in demonstrates the process of registering the callbacks of interest and calling them in `CreateSqlWindow` method.
+The code fragment from the demo plug-in demonstrates the process of registering the callbacks of interest and calling them in `CreateSqlWindow` method. You can see the full code in  [DemoPlugin.cs](https://github.com/aniskop/plsql-developer-plugin-net/blob/master/PlsqlDeveloperPluginNet/DemoPluginNet/).
 
 ```csharp
 using System;
