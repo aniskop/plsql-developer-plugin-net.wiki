@@ -49,6 +49,6 @@ public static void OnMenuClick(int index)
 
 `CreateMenuItem` is called 99 times for each plug-in this way allowing each plug-in to create up to 99 distinct menu items. First time `CreateMenuItem` is called with index value 1, second time with value 2 and so on until the last time with value 99. Of course, you don't need 99 duplicated menu items, thus check the index value passed to the function, as demonstrated in the example above.
 
-If `CreateMenuItem` call must result in menu item creation (index parameter value matches the one you've chosen for your menu item), function must return a string, containing menu item name and its location. Otherwise return an empty (not null) string. For details on string format refer to "PL/SQL Developer Plug-In interface Documentation" page 2.
+If `CreateMenuItem` call must result in menu item creation (index parameter value matches the one you've chosen for your menu item), function must return a string, containing menu item name and its location. Otherwise return an empty string or null. For details on string format refer to "PL/SQL Developer Plug-In interface Documentation" page 2.
 
 When user clicks the menu item created by your plug-in, PL/SQL Developer calls `OnMenuClick` and passes an index of the menu item clicked. Check whether it matches the value you've assigned, and process accordingly. See the example above.
