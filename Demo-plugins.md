@@ -1,0 +1,5 @@
+The [demo plug-ins](https://github.com/aniskop/plsql-developer-plugin-net/tree/master/PlsqlDeveloperPluginNet) demonstrate concepts described in this wiki.
+* [DemoPluginNet](https://github.com/aniskop/plsql-developer-plugin-net/tree/master/PlsqlDeveloperPluginNet/DemoPluginNet) is a plug-in with UI. It creates a menu item under the Tools menu. The main form of the plug-in contains buttons, each intended to demonstrate one particular part of plug-in creation.
+*  [DemoCommandLinePluginNet](https://github.com/aniskop/plsql-developer-plugin-net/tree/master/PlsqlDeveloperPluginNet/DemoCommandLinePluginNet) is a plug-in, which demonstrates concepts explained in [[Accepting commands in the command window|Accepting-commands-in-the-command-window]], e.g. creating plug-ins which can be called from command line.
+
+Feel free to download, build and try them out. Refer to project's [readme](https://github.com/aniskop/plsql-developer-plugin-net/blob/master/README.md) how to build, install and run the plug-ins.
