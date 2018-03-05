@@ -1,5 +1,7 @@
 * [[Home]]
-* [[Intro]]
+
+**Introduction**
+* [[Preface]]
 * [[Demo plug-ins|Demo-plugins]]
 
 **Main concepts**
