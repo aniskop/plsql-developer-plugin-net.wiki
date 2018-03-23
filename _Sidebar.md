@@ -1,7 +1,7 @@
 * [[Home]]
 
 **Introduction**
-* [[Preface]]
+* [Preface](./intro/Preface]
 * [[Demo plug-ins|Demo-plugins]]
 
 **Main concepts**
