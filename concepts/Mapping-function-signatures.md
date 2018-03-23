@@ -7,18 +7,18 @@ This table provides mapping rules between C#, C++ and Delphi data types.
 
 | C++       | Delphi      | C#         |
 |-----------|-------------|------------|
-| char*     | PChar       | string     |
+| char*     | PChar       | string, when passing as an argument<br/>IntPtr, when using as return type    |
 | char**    | var PChar   | out string |
 | int       | int         | int        |
 | void      | procedure   | void       |
 | BOOL      | Bool        | [MarshalAs(UnmanagedType.Bool)] bool |
 | void*     | Pointer     | IntPtr     |
 
-__Note:__ C# bool is different from C++ and Delphi's, thus it must be marshalled.
+See [[Passing and returning arguments|Passing-and-returning-arguments]] for more details on passing arguments to and receiving values back from the unmanaged code. 
 
-Some examples of matching function signature.
+Some examples of matching function signatures.
 
-__Tip:__ different names, maching your naming convention, can be used for functions and parameters names. Not necessarilly those given in the API documentation. Names do not affect signature. Anyway it is recommended that looking at the name of your function you could easily map it to the name in the API documentation. For instance, `IDE_RefreshMenus` could be `IdeRefreshMenus`.
+__Tip:__ different names, maching your naming convention, can be used for functions and parameters names. Not necessarilly those given in the API documentation. Names do not affect signature. Anyway it is recommended that looking at the name of your function you could easily map it to the name in the API documentation. For instance, `IDE_RefreshMenus` could be `IdeRefreshMenus`. See [[Recommended naming|Recommended-naming]] for some hints.
 
 IDE_RefreshMenus:
 ```

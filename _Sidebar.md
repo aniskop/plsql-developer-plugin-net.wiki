@@ -8,7 +8,7 @@
 * [[Anatomy of the plug-in|Anatomy-of-the-plugin]]
 * [[Exporting DLL functions|Exporting-DLL-functions]]
 * Using callbacks
-  - [[Concepts]]
+  - [[Concepts|Callback-concepts]]
   - [[Mapping function signatures|Mapping-function-signatures]]
   - [[Passing and returning arguments|Passing-and-returning-arguments]]
   - [[Recommended naming|Recommended-naming]]
