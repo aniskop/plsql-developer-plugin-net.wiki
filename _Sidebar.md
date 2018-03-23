@@ -1,7 +1,7 @@
 * [[Home]]
 
 **Introduction**
-* [Preface](./intro/Preface]
+* [[Preface]]
 * [[Demo plug-ins|Demo-plugins]]
 
 **Main concepts**
@@ -10,7 +10,7 @@
 * [[Using PL/SQL Developer callbacks|Using-PLSQL-Developer-callbacks]]
 * [[Mapping function signatures|Mapping-function-signatures]]
 
-**Tips &amp; hints**
+**Misc**
 * [[Using menu items|Using-menu-items]]
 * [[Accepting commands in the command window|Accepting-commands-in-the-command-window]]
 * [[Validating DLL exports]]
