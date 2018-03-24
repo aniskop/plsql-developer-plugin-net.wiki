@@ -16,7 +16,7 @@ Any other versions of Windows OS, Visual Studio and PL/SQL Developer should also
 
 If you are absolutely new to creating plug-ins for PL/SQL Developer, it is recommended to read the entire "Main concepts" chapter, starting from [[Anatomy of the plug-in|Anatomy-of-the-plugin]], which describes the main API you'll need, and then going through the rest of the topics in the chapter.
 
-If you know how PL/SQL Developer plug-ins are created in other languages, for instance, C++, Delphi, you can skip the [[Anatomy of the plug-in|Anatomy-of-the-plugin]] and read [[Exporting DLL functions|Exporting-DLL-functions]], [[Mapping function signatures|Mapping-function-signatures]], [[Passing and returning arguments|Passing-and-returning-arguments]]which desribe how things are done in C#.
+If you know how PL/SQL Developer plug-ins are created in other languages, for instance, C++, Delphi, you can skip the [[Anatomy of the plug-in|Anatomy-of-the-plugin]] and read [[Exporting DLL functions|Exporting-DLL-functions]], [[Mapping function signatures|Mapping-function-signatures]], [[Passing and returning arguments|Passing-and-returning-arguments]] which desribe how things are done in C#.
 
 Also feel free to study the source code and explanation of the demo plug-ins.
 
