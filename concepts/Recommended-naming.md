@@ -9,7 +9,7 @@ As the example, IDE_RefreshMenus callback will be used in this article.
 
 | Index    | Name             | Signature                     |
 | ---------| -----------------|-------------------------------| 
-| 64       | IDE_RefreshMenus | void IDE_RefreshMenus(int ID) |                   
+| 64       | IDE\_RefreshMenus | void IDE\_RefreshMenus(int ID) |                   
               
 
 # Naming the delegate
@@ -26,8 +26,8 @@ Note that the name now matches C# notation and the original callback name is rec
 
 # Naming the delegate variable
 
-1. Take the delegate name of the callback (`IdeRefreshMenus`).
-2. Remove the prefix, which is one of the `Ide`, `Sql` or `Sys` (`RefreshMenus`).
+1. Take the original callback name (`IDE_RefreshMenus`).
+2. Remove the prefix, which is one of the `IDE_`, `SQL_` or `SYS_` (`RefreshMenus`).
 3. Append `Callback` suffix (`RefreshMenusCallback`).
 3. Use camelCase notation (`refreshMenusCallback`).
 
