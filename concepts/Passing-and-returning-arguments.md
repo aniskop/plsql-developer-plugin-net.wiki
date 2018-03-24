@@ -66,7 +66,9 @@ canSave = windowHasEditorCallback(notCode);
 
 Strings are tricky. Method to use depends on whether string is an argument or a function return value:
 * Passing a string as an argument either in or out requires no custom marshalling &mdash; `string` data type and default marshalling works OK.
-* Receiving a string as a function return value, `IntPtr` and custom marshalling is required.
+* Receiving a string as a function return value, `IntPtr` and custom marshalling is required. 
+
+Using a `string` data type for a function return value works only in some cases, is unstable &mdash; it may work on one machine, but the same call may crash the IDE on another machine. Thus `IntPtr` is the recommended data type for function return values.
 
 Passing a string as an incoming argument:
 
