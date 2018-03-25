@@ -1,6 +1,6 @@
 PL/SQL Developer provides API, which can be called from your plug-in. Those procedures and functions are called callbacks. PL/SQL Developer passes pointers to all those callbacks to the plug-in. Then you call those procedures and functions from within your plug-in using these pointers.
 
-In C# [delegates](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/delegates/) are used to call methods by pointer. Delegates store reference to the C# _managed memory_ area, but PL/SQL Developer's provides pointers to the _unmanaged memory_. Thus some additional "magic" is needed to use these pointers. This magic is called marshalling. Marshalling makes all things work: converts pointer to delegate, enables passing arguments from managed memory to unmanaged and vice versa. .NET documentation has got nice articles about marshalling:
+In C# [delegates](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/delegates/) are used to call methods by pointer. Delegates store reference to the C# _managed memory_ area, but PL/SQL Developer provides pointers to the _unmanaged memory_. Thus some additional "magic" is needed to use these pointers. This magic is called marshalling. Marshalling makes all things work: converts pointer to delegate, enables passing arguments from managed memory to unmanaged and vice versa. .NET documentation has got nice articles about marshalling:
 * [Default Marshaling Behavior](https://docs.microsoft.com/en-us/dotnet/framework/interop/default-marshaling-behavior) &mdash; all the main things for quick understanding of the marshalling process.
 * [Interop Marshaling](https://docs.microsoft.com/en-us/dotnet/framework/interop/interop-marshaling) &mdash; large chapter with lots of articles and diagrams explaining various aspects of marshalling.
 
@@ -62,10 +62,12 @@ public static void RegisterCallback(int index, IntPtr function)
     switch (index)
     {
         case CREATE_WINDOW_CALLBACK:
-            //register callback
+            createWindowCallback =
+              (IdeCreateWindow)Marshal.GetDelegateForFunctionPointer(function, typeof(IdeCreateWindow));
             break;
         case SET_TEXT_CALLBACK:
-            //register callback
+            setTextCallback =
+              (IdeSetText)Marshal.GetDelegateForFunctionPointer(function, typeof(IdeSetText));
             break;
     }
 }
