@@ -1,6 +1,6 @@
 This article answers a question &ndash; how to make the plug-in work, when it depends on the external assemblies.
 
-It is rather rare case when the plug-in is almost self-contained and references only .NET Framework assemblies. More common case is when the  plug-in uses various frameworks to perform specific tasks. These frameworks usually come as C# assemblies (.dll files) via NuGet packages. Also the dependency may be a project in the same VS solution or just external standalone .dll file.
+It is rather rare case when the plug-in is almost self-contained and references only .NET Framework assemblies. More common case is when the  plug-in uses various frameworks to perform specific tasks. These frameworks usually come as C# assemblies (.dll files) via NuGet packages. Also the dependency may be a project in the same VS solution or just an external standalone .dll file.
 
 There are 4 ways you can make your plug-in work, when it depends on external assemblies:
 1. Use [Costura.Fody](https://www.nuget.org/packages/Costura.Fody/) to merge all dependencies into the plug-in assembly and distribute the plug-in as all-in-one assembly. This is the recommended solution because it is simple and just works. Also it is the most convenient way of distributing the plug-in since it contains of a single .dll file, which user must copy.
@@ -21,6 +21,8 @@ Merging the assemblies:
 3. Done.
 
 [This article](https://tech.trailmax.info/2014/01/bundling-all-your-assemblies-into-one-or-alternative-to-ilmerge/) provides very short intro on Costura.Fody usage, which is actually enough for building PL/SQL Developer plug-in.
+
+[DemoAssemblyMerge](https://github.com/aniskop/plsql-developer-plugin-net/tree/master/PlsqlDeveloperPluginNet/DemoAssemblyMerge) project demonstrates the concept.
 
 # Copying dependencies
 Just copy/paste dependencies (their .dll files) to the PL/SQL Developer home direcotry. More precisely, the base directory of the application domain `AppDomain.CurrentDomain.BaseDirectory`. Plug-in must be located in the plg-ins directory. The file layout must look like:
