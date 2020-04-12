@@ -18,4 +18,4 @@
 * [[Accepting commands in the command window|Accepting-commands-in-the-command-window]]
 * [[Validating DLL exports]]
 * Working with color preferences
-* Referencing external C# assemblies
+* [[Referencing external C# assemblies|Referencing-external-assemblies]]
